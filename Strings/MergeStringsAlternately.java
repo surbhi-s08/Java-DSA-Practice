@@ -1,3 +1,5 @@
+/* 
+
 package Strings;
 /* 
 Problem: Merge Strings Alternately
@@ -13,6 +15,8 @@ Approach:
 Time Complexity: O((n + m)^2)
 Space Complexity: O(n + m)
 */
+
+/* 
 
 public class MergeStringsAlternately {
 
@@ -44,3 +48,5 @@ class Solution {
         return word3;
     }
 }
+
+*/
