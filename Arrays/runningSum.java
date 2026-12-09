@@ -1,3 +1,18 @@
+/*
+Problem: Running Sum of 1D Array
+LeetCode: 1480
+
+Approach:
+1. Create a new array to store running sums.
+2. Initialize the first element with nums[0].
+3. Add the current element to the previous running sum.
+4. Return the resulting array.
+
+Time Complexity: O(n)
+Space Complexity: O(n)
+*/
+
+/* 
 package Arrays;
 
 public class runningSum {
@@ -26,3 +41,5 @@ class Solution {
         return runningSum;
     }
 }
+
+*/
