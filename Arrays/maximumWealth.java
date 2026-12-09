@@ -13,6 +13,7 @@ Time Complexity: O(m * n)
 Space Complexity: O(1)
 */
 
+/* 
 package Arrays;
 
 public class maximumWealth {
@@ -40,3 +41,5 @@ class Solution {
       return maxWealth ;
     }
 }
+
+*/
